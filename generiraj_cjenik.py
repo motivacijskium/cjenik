@@ -73,8 +73,8 @@ ARTIKLI = [
         "naziv": "Psihološki dekoder — e-knjiga (PDF)",
         "maloprodajna_cijena": "24.00",
         "bazna_cijena": "16.00",
-        "posebni_oblik_prodaje": "DA",
-        "naziv_posebnog_oblika_prodaje": "Akcija — ponuda za prve čitatelje",
+        "posebni_oblik_prodaje": "NE",
+        "naziv_posebnog_oblika_prodaje": "",
     },
     {
         "sifra": "MU-PD-AUDIO",
